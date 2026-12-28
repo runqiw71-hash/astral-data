@@ -1,0 +1,1 @@
+const r=a=>a,t="/astral-data/";function n(a){return`${t}catalog/character/${a}.webp`}function o(a){return`${t}catalog/light_cone/${a}.webp`}function e(a){const c=a.target;c.src.endsWith("/favicon.svg")||(c.src=`${t}favicon.svg`)}export{n as c,e as i,o as l,r as m};
